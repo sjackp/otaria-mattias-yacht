@@ -8,6 +8,10 @@ Mattia's yacht only shows up in Vice City when the story needs it. This mod brin
 
 </div>
 
+<!-- photos -->
+![The Otaria, Mattia's yacht, with the sun behind it](images/cover.jpg)
+<!-- /photos -->
+
 ## What this mod does
 - **Brings the yacht back.** It's in the water off Vice City, inside and out, from Chapter 2 on.
 - **Makes the bed work.** It uses the game's own sleep scene. You lie down, pick a wake-up time, the clock moves forward and your character wakes up rested, with a stamina buff.
@@ -15,6 +19,16 @@ Mattia's yacht only shows up in Vice City when the story needs it. This mod brin
 - **Lets you use your phone in bed.** Lie down and choose **Phone**.
 - **Adds the game's own wardrobe,** with the same menu and clothes as at a safehouse.
 - **Adds a map icon** with the game's safehouse symbol, named Otaria.
+
+<!-- photos -->
+| Lounge | Bed |
+| --- | --- |
+| ![The lounge on the yacht, with the DJ booth](images/lounge.jpg) | ![Lucia on her phone and Jason asleep in bed on the yacht](images/bed.jpg) |
+
+| Phone in bed | Wardrobe |
+| --- | --- |
+| ![Using the phone in bed on the yacht](images/phone-in-bed.jpg) | ![Jason at the wardrobe on the yacht](images/wardrobe.jpg) |
+<!-- /photos -->
 
 ## What you need
 
